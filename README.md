@@ -23,14 +23,11 @@
 
 ## `01 //` TENTANG CODETA.ID
 
-> **CODETA.ID** adalah **IT Consultant & Software House** berbasis di Makassar & Maros, Sulawesi Selatan. Kami merancang dan membangun sistem digital yang **andal, terukur, dan berdampak nyata** untuk bisnis, startup, instansi, hingga riset akademik IT.
-
-| Layanan Utama | Fokus Solusi |
-| :--- | :--- |
-| **Web & Enterprise App** | Sistem Informasi Bisnis, ERP, POS, Dashboard & REST API |
-| **Mobile Development** | Aplikasi Android & iOS lintas platform (Flutter & Kotlin) |
-| **IT Consulting & UI/UX** | Perancangan arsitektur sistem, UML/ERD & desain produk |
-| **Riset & Tugas Akhir IT** | Pendampingan full mentoring sistem & metodologi hingga sidang |
+<div align="center">
+  <a href="https://codeta.web.id/#layanan">
+    <img src="./about.svg" alt="Tentang &amp; Layanan CODETA.ID" width="100%" />
+  </a>
+</div>
 
 ---
 
