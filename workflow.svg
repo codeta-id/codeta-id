@@ -1,0 +1,50 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="220" rx="16" fill="#0A0C18"/>
+
+  <!-- Connector Lines -->
+  <path d="M 275 110 L 315 110" stroke="#00B4FF" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="313,102 327,110 313,118" fill="#00B4FF"/>
+
+  <path d="M 575 110 L 615 110" stroke="#00B4FF" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="613,102 627,110 613,118" fill="#00B4FF"/>
+
+  <path d="M 875 110 L 915 110" stroke="#00B4FF" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="913,102 927,110 913,118" fill="#00B4FF"/>
+
+  <!-- Card 01 -->
+  <rect x="28" y="34" width="246" height="156" rx="12" fill="#00B4FF"/>
+  <rect x="20" y="26" width="246" height="156" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+  <rect x="38" y="44" width="44" height="28" rx="6" fill="#0066FF" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="60" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="900" fill="#FFFFFF">01</text>
+  <text x="38" y="102" font-family="system-ui, sans-serif" font-size="18" font-weight="900" fill="#0F172A">KONSULTASI GRATIS</text>
+  <text x="38" y="128" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">Diskusi kebutuhan bisnis,</text>
+  <text x="38" y="148" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">fitur &amp; topik IT Anda.</text>
+
+  <!-- Card 02 -->
+  <rect x="332" y="34" width="246" height="156" rx="12" fill="#FACC15"/>
+  <rect x="324" y="26" width="246" height="156" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+  <rect x="342" y="44" width="44" height="28" rx="6" fill="#0F172A"/>
+  <text x="364" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="900" fill="#FACC15">02</text>
+  <text x="342" y="102" font-family="system-ui, sans-serif" font-size="18" font-weight="900" fill="#0F172A">PROPOSAL &amp; DEAL</text>
+  <text x="342" y="128" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">Scope fitur, biaya &amp; timeline</text>
+  <text x="342" y="148" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">disepakati transparan.</text>
+
+  <!-- Card 03 -->
+  <rect x="636" y="34" width="246" height="156" rx="12" fill="#6366F1"/>
+  <rect x="628" y="26" width="246" height="156" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+  <rect x="646" y="44" width="44" height="28" rx="6" fill="#6366F1" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="668" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="900" fill="#FFFFFF">03</text>
+  <text x="646" y="102" font-family="system-ui, sans-serif" font-size="18" font-weight="900" fill="#0F172A">PENGERJAAN &amp; LIVE</text>
+  <text x="646" y="128" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">Pantau progres real-time</text>
+  <text x="646" y="148" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569">memakai Kode Akses.</text>
+
+  <!-- Card 04 -->
+  <rect x="940" y="34" width="246" height="156" rx="12" fill="#22C55E"/>
+  <rect x="932" y="26" width="246" height="156" rx="12" fill="#0066FF" stroke="#0F172A" stroke-width="4"/>
+  <rect x="950" y="44" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="972" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="900" fill="#0066FF">04</text>
+  <text x="950" y="102" font-family="system-ui, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF">SERAH TERIMA &amp; SLA</text>
+  <text x="950" y="128" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E0F2FE">100% source code, panduan</text>
+  <text x="950" y="148" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E0F2FE">&amp; garansi perbaikan bug.</text>
+</svg>
