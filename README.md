@@ -14,7 +14,7 @@
   <a href="https://www.instagram.com/codeta.id_/">
     <img src="https://img.shields.io/badge/INSTAGRAM-@CODETA.ID__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:info@codeta.id">
+  <a href="mailto:codeta.software@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-CODETA.SOFTWARE@GMAIL.COM-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
