@@ -52,9 +52,11 @@
 
 ## `03 //` ALUR KERJA KAMI
 
-```text
-[ 01. KONSULTASI GRATIS ] ──▶ [ 02. PROPOSAL & DEAL ] ──▶ [ 03. PENGERJAAN & CEK LIVE ] ──▶ [ 04. SERAH TERIMA & GARANSI ]
-```
+<div align="center">
+  <a href="https://codeta.web.id/cek-progres">
+    <img src="./workflow.svg" alt="4 Langkah Alur Kerja CODETA.ID" width="100%" />
+  </a>
+</div>
 
 - **100% Transparan**: Progres pengerjaan proyek dapat dipantau real-time di [codeta.web.id/cek-progres](https://codeta.web.id/cek-progres).
 - **100% Hak Cipta Source Code**: Seluruh source code dan dokumentasi diserahkan penuh kepada klien.
